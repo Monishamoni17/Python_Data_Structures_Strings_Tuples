@@ -15,7 +15,7 @@ The project covers the full workflow of working with text and fixed collections 
 • Creating, combining, repeating and accessing elements in tuples
 
 ## Tools: 
-Python 3 and Google Colab Notebook
+Google Colab Notebook
 
 ## Outcome: 
 Every task is solved with clean, commented code, and the actual output is shown beside it, so the logic is easy to follow and verify.
