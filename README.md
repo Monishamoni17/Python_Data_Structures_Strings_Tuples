@@ -1,5 +1,6 @@
 #  Python Data Structures – Strings & Tuples
-
+Strings (Concatenation, Slicing and Other Methods) | Tuples (Creation, Modification and Access)
+ 
 ## 📌 Project Overview
 
 ### 🎯 Objective
@@ -217,6 +218,3 @@ print(t_combine[-3:])           # e. last three elements
 📊 Excel | SQL | Power BI | Python
 
 *Learning one concept at a time, and documenting every step.*
-
-render.vercel.app/api?type=waving\&color=gradient\&customColorList=6,11,20\&height=100\&section=footer)" alt="footer"/>
-\</p>
