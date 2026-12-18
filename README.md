@@ -9,11 +9,10 @@ Build a strong foundation in Python's core data structures, strings and tuples, 
 
 ## Scope: 
 The project covers the full workflow of working with text and fixed collections of values:
-
-Taking input from the user and building a message with string concatenation
-Extracting parts of a string using indexing and slicing
-Transforming text with built-in string methods
-Creating, combining, repeating and accessing elements in tuples
+• Taking input from the user and building a message with string concatenation
+• Extracting parts of a string using indexing and slicing
+• Transforming text with built-in string methods
+• Creating, combining, repeating and accessing elements in tuples
 
 ## Tools: 
 Python 3 and Google Colab Notebook
