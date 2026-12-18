@@ -20,10 +20,10 @@ Google Colab Notebook
 ## Outcome: 
 Every task is solved with clean, commented code, and the actual output is shown beside it, so the logic is easy to follow and verify.
 
-## 🧵 Strings	                   📦 Tuples
-Concatenation with user input	   Creating and joining tuples
-Indexing and slicing	           Repeating elements
-Built-in string methods	           Accessing single and multiple elements
+## 🧵 Strings	📦 Tuples
+Concatenation with user input	Creating and joining tuples
+Indexing and slicing	Repeating elements
+Built-in string methods	Accessing single and multiple elements
 
 ## 🧰 Skills Demonstrated
 
