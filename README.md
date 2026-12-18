@@ -1,4 +1,4 @@
-## Python Assignment 1: Data Structures - Strings & Tuples
+## Python Data Structures - Strings & Tuples
 
 Strings (Concatenation, Slicing and Other Methods) | Tuples (Creation, Modification and Access)
 
