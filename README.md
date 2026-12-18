@@ -2,17 +2,29 @@
 
 Strings (Concatenation, Slicing and Other Methods) | Tuples (Creation, Modification and Access)
 
-## 🎯 About This Assignment
+## 📌 Project Overview
 
-This project is part of my **Data Analytics** learning journey. Before working with data in Pandas, SQL or Power BI, I wanted a solid grip on how Python handles **text** and **fixed collections of values**. Every task below is solved in a Google Colab notebook, with the code and the real output side by side.
+## Objective: 
+Build a strong foundation in Python's core data structures, strings and tuples, which are the base for cleaning and analysing data later with Pandas, SQL and Power BI.
 
-| 🧵 Strings | 📦 Tuples |
-|---|---|
-| Concatenation with user input | Creating and joining tuples |
-| Indexing and slicing | Repeating elements |
-| Built-in string methods | Accessing single and multiple elements |
+## Scope: 
+The project covers the full workflow of working with text and fixed collections of values:
 
----
+Taking input from the user and building a message with string concatenation
+Extracting parts of a string using indexing and slicing
+Transforming text with built-in string methods
+Creating, combining, repeating and accessing elements in tuples
+
+## Tools: 
+Python 3 and Google Colab Notebook
+
+## Outcome: 
+Every task is solved with clean, commented code, and the actual output is shown beside it, so the logic is easy to follow and verify.
+
+## 🧵 Strings	                   📦 Tuples
+Concatenation with user input	   Creating and joining tuples
+Indexing and slicing	           Repeating elements
+Built-in string methods	           Accessing single and multiple elements
 
 ## 🧰 Skills Demonstrated
 
@@ -177,16 +189,6 @@ print(t_combine[-3:])           # e. last three elements
  ┣ 📓 Python_Strings_and_Tuples.ipynb   ← Google Colab notebook with all solutions
  ┗ 📄 README.md                         ← Project documentation
 ```
-
-## ▶️ How to Run
-
-1. Download the notebook from this repository.
-2. Open [Google Colab](https://colab.research.google.com) and choose **File → Upload notebook**.
-3. Run the cells from top to bottom with **Shift + Enter**, and type a name when asked.
-
----
-
-<div align="center">
 
 ### 👩‍💻 Monisha
 **Aspiring Data Analyst** | Excel • SQL • Power BI • Python
